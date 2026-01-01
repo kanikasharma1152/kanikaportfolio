@@ -10,7 +10,7 @@ import project6Video from "@/assets/videos/project6.mp4";
 const projects = [
   {
     id: 1,
-    title: "E-Commerce Platform",
+    title: "BMW",
     category: "Web Designer",
     description: "A modern e-commerce website with intuitive shopping experience, smooth animations, and responsive design for all devices.",
     video: project4Video,
@@ -18,7 +18,7 @@ const projects = [
   },
   {
     id: 2,
-    title: "Portfolio Website",
+    title: "SmartCloud Banking",
     category: "Programmer",
     description: "Creative portfolio design showcasing modern programming principles with beautiful visual elements and clean code architecture.",
     video: project5Video,
@@ -26,7 +26,7 @@ const projects = [
   },
   {
     id: 3,
-    title: "Business Dashboard",
+    title: "Virtual Classroom Platform",
     category: "Data Science",
     description: "Data-driven dashboard design with intuitive interface and comprehensive analytics visualization for business insights.",
     video: project6Video,

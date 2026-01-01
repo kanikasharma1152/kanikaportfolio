@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Mail, Phone, MapPin, Send, ArrowRight } from "lucide-react";
+import { Mail, Phone, MapPin, Send, ArrowRight, Github, Linkedin, Instagram } from "lucide-react";
 import Layout from "@/components/layout/Layout";
 
 const Contact = () => {
@@ -32,21 +32,27 @@ const Contact = () => {
     {
       icon: Mail,
       title: "Email",
-      value: "hello@kanika.dev",
-      href: "mailto:hello@kanika.dev",
+      value: "kanikasharma.ds06@gmail.com",
+      href: "mailto:kanikasharma.ds06@gmail.com",
     },
     {
       icon: Phone,
       title: "Phone",
-      value: "+1 (555) 123-4567",
-      href: "tel:+15551234567",
+      value: "+91 8103991132",
+      href: "tel:+918103991132",
     },
     {
       icon: MapPin,
       title: "Location",
-      value: "San Francisco, CA",
+      value: "MP, India",
       href: "#",
     },
+  ];
+
+  const socialLinks = [
+    { icon: Github, label: "GitHub", href: "https://github.com/kanikasharma1152" },
+    { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/kanika-sharma-5002b6315/" },
+    { icon: Instagram, label: "Instagram", href: "https://instagram.com/kanika__0622" },
   ];
 
   return (
@@ -102,13 +108,16 @@ const Contact = () => {
               <div className={`p-6 rounded-2xl glass-effect border border-border/50 transition-all duration-700 ${isVisible ? 'opacity-100' : 'opacity-0'}`} style={{ transitionDelay: "600ms" }}>
                 <h3 className="font-semibold mb-4">Follow Me</h3>
                 <div className="flex gap-3">
-                  {["GitHub", "LinkedIn", "Twitter", "Instagram"].map((social) => (
+                  {socialLinks.map((social) => (
                     <a
-                      key={social}
-                      href="#"
-                      className="px-4 py-2 rounded-lg text-sm glass-effect border border-border/50 hover:border-primary hover:text-primary transition-all duration-300"
+                      key={social.label}
+                      href={social.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 px-4 py-2 rounded-lg text-sm glass-effect border border-border/50 hover:border-primary hover:text-primary hover:glow-effect-subtle transition-all duration-300"
                     >
-                      {social}
+                      <social.icon className="w-4 h-4" />
+                      {social.label}
                     </a>
                   ))}
                 </div>

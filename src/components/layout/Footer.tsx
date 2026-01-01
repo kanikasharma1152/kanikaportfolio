@@ -1,14 +1,13 @@
 import { Link } from "react-router-dom";
-import { Github, Linkedin, Twitter, Instagram, Mail, ArrowUpRight } from "lucide-react";
+import { Github, Linkedin, Instagram, Mail, ArrowUpRight } from "lucide-react";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const socialLinks = [
-    { icon: Github, href: "#", label: "GitHub" },
-    { icon: Linkedin, href: "#", label: "LinkedIn" },
-    { icon: Twitter, href: "#", label: "Twitter" },
-    { icon: Instagram, href: "#", label: "Instagram" },
+    { icon: Github, href: "https://github.com/kanikasharma1152", label: "GitHub" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/kanika-sharma-5002b6315/", label: "LinkedIn" },
+    { icon: Instagram, href: "https://instagram.com/kanika__0622", label: "Instagram" },
   ];
 
   return (
@@ -61,11 +60,11 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-semibold mb-6">Get in Touch</h3>
             <a
-              href="mailto:hello@kanika.dev"
+              href="mailto:kanikasharma.ds06@gmail.com"
               className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors duration-300"
             >
               <Mail className="w-5 h-5" />
-              hello@kanika.dev
+              kanikasharma.ds06@gmail.com
             </a>
             <div className="mt-6">
               <Link to="/contact" className="btn-outline text-sm">

@@ -1,8 +1,8 @@
 # Portfolio Project
 
-## 👋 About Me
+## Hello 👋 About Me
 
-Hi, I’m **Kanika** 👩‍💻
+Hi, I’m **Kanika** 👩‍💻 
 
 I am a passionate **Web Designer and Developer** with an interest in **Data Science and Python-based solutions**. I focus on creating clean, responsive, and user-friendly websites, along with practical programming solutions that solve real-world problems.
 

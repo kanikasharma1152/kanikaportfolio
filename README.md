@@ -1,6 +1,6 @@
 # Portfolio Project
 
-## Hello 👋 About Me
+## 👋 About Me
 
 Hi, I’m **Kanika** 👩‍💻 
 
